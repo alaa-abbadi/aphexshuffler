@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>aphex</title>
+ </head>
+ <body>
+  <h1>aphex shuffler </h1>
+
+    <iframe id="player" width="560" height="315" src="" frameborder="0" allow="autoplay" ></iframe>
+
+
+  
+  <br>
+  <button onclick="shuffle()">shuffle</button>"
+
+  <script>
+    const tracks = [
+   "5ZT3gTu4Sjw",
+   "sWcLccMuCA8",
+   "Z560IPR4r2s",
+   "ulj5UJ5GHvE",
+   "uxTdTaNIUxo",
+   "TZ827lkktYs",
+   "_AWIqXzvX-U",
+   "Xw5AiRVqfqk",
+   "h-9UvrLyj3k",
+   "UBS4Gi1y_nc"
+  ];
+
+  function shuffle() {
+    const random = tracks[Math.floor(Math.random() * tracks.length)];
+    document.getElementById("player").src = "https://www.youtube.com/embed/" + random + "?autoplay=1";
+
+  }
+
+  </script>
+  </body>
+</html>
